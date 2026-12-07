@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <script async src="https://cdn.ampproject.org/v0.js"></script>
-<script async custom-element="amp-analytics" src="https://cdn.ampproject.org/v0/amp-analytics-0.1.js"></script>
+<script async custom-element="amp-analytics" src="https://cdn.ampproject.org/v0/amp-analytics-0.1.js"></script><script async custom-element="amp-consent" src="https://cdn.ampproject.org/v0/amp-consent-0.1.js"></script>
 <meta name="viewport" content="width=device-width,minimum-scale=1,initial-scale=1">
   <title>Imóveis com Valor | Consultoria em Investimentos Imobiliários no RN</title>
   <meta name="description" content="Consultoria prime em investimentos imobiliários no Rio Grande do Norte. Apartamentos, casas, condomínios, sítios, fazendas, terrenos e terras com potencial mineral. Mais de 25 anos de mercado e 500 casos de sucesso.">
@@ -738,6 +738,7 @@ p { margin: 0 0 1.1em; }
 .reveal,.reveal.is-in,.reveal.is-visible{opacity:1;transform:none}
 .amp-cta{display:flex;flex-direction:column;gap:16px;align-items:flex-start}.amp-cta p{margin:0}
 :where(.parallax__media,.about__frame,.cat-card__media){position:relative}
+.cc-banner{position:fixed;z-index:2147483000;left:16px;right:16px;bottom:16px;max-width:440px;display:flex;flex-direction:column;gap:14px;padding:18px 20px;border-radius:4px;background:#faf7f1;color:#1b2521;box-shadow:0 18px 50px -12px rgba(0,0,0,.35),0 0 0 1px rgba(0,0,0,.06);font-size:.92rem;line-height:1.5}.cc-banner p{margin:0}.cc-actions{display:flex;gap:8px}.cc-btn{flex:1;padding:10px 16px;border-radius:999px;font:inherit;font-weight:600;font-size:.88rem;cursor:pointer;border:1px solid currentColor;background:transparent;color:inherit}.cc-accept{background:#0f2a24;border-color:#0f2a24;color:#faf7f1}@media (min-width:640px){.cc-banner{right:auto}}.cc-link{background:none;border:0;padding:0;font:inherit;color:inherit;text-decoration:underline;cursor:pointer}
 </style>
 </head>
 <body>
@@ -1063,7 +1064,7 @@ p { margin: 0 0 1.1em; }
       </div>
     </div>
     <div class="container footer__bottom">
-      <span>© <span id="year"></span> Imóveis com Valor. Todos os direitos reservados.</span>
+      <span>© <span id="year"></span> Imóveis com Valor. Todos os direitos reservados. · <button type="button" class="cc-link" on="tap:consent.prompt">Preferências de cookies</button></span>
       <span class="footer__credits">Fotos: Unsplash · Turmalina Paraíba: Parent Géry, <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener">CC BY-SA 3.0</a>, via Wikimedia Commons</span>
     </div>
   </footer>
@@ -1081,6 +1082,6 @@ p { margin: 0 0 1.1em; }
     <symbol id="i-pin" viewbox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s7-6.2 7-11.5a7 7 0 1 0-14 0C5 14.8 12 21 12 21Z"></path><circle cx="12" cy="9.5" r="2.5"></circle></g></symbol>
     <symbol id="i-clock" viewbox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></g></symbol>
   </svg>
-<amp-analytics type="gtag" data-credentials="include"><script type="application/json">{"vars": {"gtag_id": "G-B6QM9E9TVZ", "config": {"G-B6QM9E9TVZ": {"groups": "default"}}}}</script></amp-analytics></body>
+<amp-consent id="consent" layout="nodisplay"><script type="application/json">{"consentInstanceId":"cookie-consent","consentRequired":true,"promptUI":"cc-ui"}</script><div id="cc-ui" class="cc-banner" role="region" aria-label="Aviso de cookies"><p>Usamos cookies do Google Analytics para entender como o site é usado e melhorá-lo. Eles só são ativados se você aceitar.</p><div class="cc-actions"><button type="button" class="cc-btn" on="tap:consent.reject">Recusar</button><button type="button" class="cc-btn cc-accept" on="tap:consent.accept">Aceitar</button></div></div></amp-consent><amp-analytics type="gtag" data-credentials="include" data-block-on-consent><script type="application/json">{"vars": {"gtag_id": "G-B6QM9E9TVZ", "config": {"G-B6QM9E9TVZ": {"groups": "default"}}}}</script></amp-analytics></body>
 
 </html>
