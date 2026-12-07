@@ -1,0 +1,6 @@
+# robots.txt — https://imoveiscomvalor.com.br
+# Todo o conteúdo público pode ser rastreado por buscadores e assistentes de IA.
+User-agent: *
+Allow: /
+
+Sitemap: https://imoveiscomvalor.com.br/sitemap.xml
